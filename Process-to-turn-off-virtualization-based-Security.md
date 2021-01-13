@@ -1,4 +1,7 @@
-**Process to turn off virtualization-based Security:**
+# VMware PlayerとDevice/Credential Guardには互換性がありません 場合の対処
+
+**Process to turn off virtualization-based Secu
+rity:**
 Below steps can be followed to turn off virtualization-based Security for Windows 10 Home & Pro:
 For Microsoft Windows 10 Pro & above:
 1. Edit group policy (gpedit)
