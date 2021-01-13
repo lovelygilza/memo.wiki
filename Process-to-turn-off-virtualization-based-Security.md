@@ -1,0 +1,10 @@
+**Process to turn off virtualization-based Security:**
+Below steps can be followed to turn off virtualization-based Security for Windows 10 Home & Pro:
+For Microsoft Windows 10 Pro & above:
+1. Edit group policy (gpedit)
+2. Go to Local Computer Policy > Computer Configuration > Administrative Templates > System
+3. Double Click on Device Guard on the right hand side to open.
+4. Double Click on "Turn On Virtualization Security" to open a new window
+5. It would be "Not Configured", Select "Disable" and click "Ok"
+6. Close the Group Policy Editor.
+7. Restart the system
