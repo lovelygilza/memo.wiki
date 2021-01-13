@@ -13,3 +13,4 @@ For Microsoft Windows 10 Pro & above:
 
 
 https://www.wareko.jp/blog/vmware-player-and-device-credential-guard-are-incompatible-solutions#toc4
+https://www.youtube.com/watch?v=bmwyN6oiUU8
