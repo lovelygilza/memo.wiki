@@ -7,4 +7,6 @@ For Microsoft Windows 10 Pro & above:
 4. Double Click on "Turn On Virtualization Security" to open a new window
 5. It would be "Not Configured", Select "Disable" and click "Ok"
 6. Close the Group Policy Editor.
-7. Restart the system
+
+
+https://www.wareko.jp/blog/vmware-player-and-device-credential-guard-are-incompatible-solutions#toc4
